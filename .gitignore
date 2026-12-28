@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# ---- 测试与工具缓存 ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---- 数据与临时产物 ----
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.tmp/
+tmp/
+out/
+output/
+
+# ---- 密钥与本地配置（务必保留这一条）----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "demo-tool"
+version = "0.1.0"
+description = "把杂乱的文件名规范成可排序的短横线格式"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "hanshuiyinsuo", email = "change100@126.com" }]
+keywords = ["filename", "cli", "rename"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6", "pytest>=8"]
+
+[project.scripts]
+demo-tool = "demo_tool.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/hanshuiyinsuo/demo-tool"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/demo_tool"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
